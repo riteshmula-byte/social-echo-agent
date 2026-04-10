@@ -1,0 +1,6 @@
+streamlit==1.56.0
+requests==2.33.0
+youtube-transcript-api==1.2.4
+tweepy==4.16.0
+mcp==1.27.0
+ 
